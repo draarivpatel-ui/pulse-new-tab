@@ -1,0 +1,13 @@
+{
+  "name": "pulse-new-tab",
+  "version": "1.0.0",
+  "description": "A zero-dependency browser new-tab dashboard with quick links, a clock and NASA APOD",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-concurrency=1"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

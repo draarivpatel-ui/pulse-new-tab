@@ -61,6 +61,16 @@ When I tackled the Stardance "Give Your Website a Pulse" mission, I wanted to bu
 - `script.js` - Clock ticker, keyboard shortcut router, `localStorage` quick-links CRUD, NASA APOD client with offline cache, and HTML5 canvas starfield
 - `screenshot.png` - Full-window screenshot of Pulse running in the browser
 
+## Tests
+
+Requires Node.js (no packages). From this folder:
+
+```bash
+npm test
+```
+
+The static integrity suite checks markup references, rendering boundaries, keyboard-shortcut guards, URL validation and repository hygiene.
+
 ## License
 
 MIT.
