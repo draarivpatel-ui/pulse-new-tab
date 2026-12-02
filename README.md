@@ -1,6 +1,6 @@
 # Pulse - My Custom Browser New-Tab Dashboard
 
-**Live Demo:** [https://aariv.me/pulse-new-tab/](https://aariv.me/pulse-new-tab/)
+**Live Demo:** [https://aariv.xyz/pulse-new-tab/](https://aariv.xyz/pulse-new-tab/)
 
 ![Pulse new-tab dashboard](screenshot.png)
 
@@ -44,14 +44,14 @@ When I tackled the Stardance "Give Your Website a Pulse" mission, I wanted to bu
 
 ## How to Run It or Set It as Your New Tab
 
-1. **Try it live**: Open [https://aariv.me/pulse-new-tab/](https://aariv.me/pulse-new-tab/).
+1. **Try it live**: Open [https://aariv.xyz/pulse-new-tab/](https://aariv.xyz/pulse-new-tab/).
 2. **Run locally**: Clone this repository and open `index.html` directly in any browser, or run a local static server:
    ```bash
    python3 -m http.server 8080
    # Open http://localhost:8080
    ```
 3. **Use as your browser startup / new-tab page**:
-   - In Chrome / Brave / Arc: Go to **Settings -> On startup -> Open a specific page or set of pages** and add `https://aariv.me/pulse-new-tab/` (or your local `file://` path via a Custom New Tab URL extension).
+   - In Chrome / Brave / Arc: Go to **Settings -> On startup -> Open a specific page or set of pages** and add `https://aariv.xyz/pulse-new-tab/` (or your local `file://` path via a Custom New Tab URL extension).
 
 
 ## Project Files
